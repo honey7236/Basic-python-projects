@@ -1,0 +1,14 @@
+[
+    {
+        "name": "honey",
+        "account_number": 12345,
+        "branch": "bhopal",
+        "balance": 500
+    },
+    {
+        "name": "rahul",
+        "account_number": 54321,
+        "branch": "indore",
+        "balance": 1500
+    }
+]

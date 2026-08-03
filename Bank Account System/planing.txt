@@ -1,0 +1,59 @@
+Fuctionality has to created
+
+Create a bank account
+Deposit money
+Withdraw money
+Check balance
+View account details
+Exit
+
+--------------------------------------------
+
+Classes
+
+BankAccount
+
+-----------------------------------
+
+the Attributes
+
+Account Holder Name
+
+Account Number
+
+Balance
+
+----------------------------------
+
+Constructor
+
+Enter Name:
+Enter Account Number:
+
+---------------------------------
+
+The Methods
+
+deposit()
+
+withdraw()
+
+check_balance()
+
+display_details()
+
+-----------------------------------
+
+Menu
+
+1. Deposit
+
+2. Withdraw
+
+3. Check Balance
+
+4. Display Details
+
+5. Exit
+
+
