@@ -2,252 +2,302 @@ python_questions = [
     {
         "question": "What is the correct file extension for Python files?",
         "options": [".pyth", ".pt", ".py", ".python"],
-        "answer": ".py"
+        "answer": ".py",
+        "explanation": "Python source code files use the .py extension."
     },
     {
         "question": "Which of the following is a mutable data type in Python?",
         "options": ["tuple", "list", "string", "int"],
-        "answer": "list"
+        "answer": "list",
+        "explanation": "A list is mutable, meaning its elements can be changed, added, or removed after creation, unlike tuples, strings, and integers."
     },
     {
         "question": "What is the output of type(5) in Python?",
         "options": ["<class 'str'>", "<class 'int'>", "<class 'float'>", "<class 'bool'>"],
-        "answer": "<class 'int'>"
+        "answer": "<class 'int'>",
+        "explanation": "5 is a whole number without a decimal point, so Python treats it as an integer (<class 'int'>)."
     },
     {
         "question": "Which keyword is used to define a function in Python?",
         "options": ["func", "def", "function", "lambda"],
-        "answer": "def"
+        "answer": "def",
+        "explanation": "Python uses the 'def' keyword followed by the function name and parentheses to define a named function."
     },
     {
         "question": "What does the len() function do?",
         "options": ["Returns the length of an object", "Deletes an object", "Converts text to lowercase", "Returns the largest value"],
-        "answer": "Returns the length of an object"
+        "answer": "Returns the length of an object",
+        "explanation": "The built-in len() function returns the number of items in sequences or collections like strings, lists, tuples, and dictionaries."
     },
     {
         "question": "Which operator is used for exponentiation in Python?",
         "options": ["^", "**", "//", "%"],
-        "answer": "**"
+        "answer": "**",
+        "explanation": "In Python, '**' raises a number to a power (for example, 2 ** 3 equals 8), whereas '^' is bitwise XOR."
     },
     {
         "question": "What is the result of 7 // 2 in Python?",
         "options": ["3.5", "3", "4", "3.0"],
-        "answer": "3"
+        "answer": "3",
+        "explanation": "The '//' operator performs floor division, dividing 7 by 2 and rounding down to the nearest whole number (3)."
     },
     {
         "question": "Which function is used to take input from the user?",
         "options": ["input()", "get()", "scan()", "read()"],
-        "answer": "input()"
+        "answer": "input()",
+        "explanation": "The built-in input() function pauses execution, reads a line typed by the user, and returns it as a string."
     },
     {
         "question": "Which string method converts all characters to lowercase?",
         "options": ["lower()", "toLowerCase()", "lowercase()", "small()"],
-        "answer": "lower()"
+        "answer": "lower()",
+        "explanation": "In Python, str.lower() returns a new string with all uppercase characters converted to lowercase."
     },
     {
         "question": "What is the correct way to create a tuple with a single element?",
         "options": ["(5)", "(5,)", "[5]", "{5}"],
-        "answer": "(5,)"
+        "answer": "(5,)",
+        "explanation": "A trailing comma is required to distinguish a single-element tuple (5,) from an integer inside parentheses (5)."
     },
     {
         "question": "Which data structure does not allow duplicate elements?",
         "options": ["list", "tuple", "set", "dictionary"],
-        "answer": "set"
+        "answer": "set",
+        "explanation": "A Python set stores only unique items and automatically discards duplicate values."
     },
     {
         "question": "How do you access the value of key name in a dictionary called person?",
         "options": ["person.name", "person[\"name\"]", "person->name", "person(name)"],
-        "answer": "person[\"name\"]"
+        "answer": "person[\"name\"]",
+        "explanation": "Dictionary values are accessed using square brackets with the key name, such as person[\"name\"]."
     },
     {
         "question": "What range does range(5) generate?",
         "options": ["1 to 5", "0 to 4", "0 to 5", "1 to 4"],
-        "answer": "0 to 4"
+        "answer": "0 to 4",
+        "explanation": "range(5) starts at 0 by default and stops before 5, yielding 0, 1, 2, 3, and 4."
     },
     {
         "question": "Which loop is used when the number of iterations is known in advance?",
         "options": ["while loop", "for loop", "do-while loop", "nested loop"],
-        "answer": "for loop"
+        "answer": "for loop",
+        "explanation": "A for loop iterates over a fixed sequence or range, making it ideal when the iteration count is known."
     },
     {
         "question": "What is the output of \"5\" + \"5\" in Python?",
         "options": ["10", "\"55\"", "Error", "5.5"],
-        "answer": "\"55\""
+        "answer": "\"55\"",
+        "explanation": "The + operator concatenates strings rather than adding numbers, so \"5\" + \"5\" produces \"55\"."
     },
     {
         "question": "Which statement is used to exit a loop prematurely?",
         "options": ["exit", "stop", "break", "return"],
-        "answer": "break"
+        "answer": "break",
+        "explanation": "The break statement immediately terminates the nearest enclosing loop."
     },
     {
         "question": "Which statement skips the current iteration and continues with the next one?",
         "options": ["skip", "continue", "pass", "next"],
-        "answer": "continue"
+        "answer": "continue",
+        "explanation": "The continue statement jumps directly to the next iteration of the loop without executing remaining statements in the current iteration."
     },
     {
         "question": "What does the pass statement do in Python?",
         "options": ["Terminates the program", "Does nothing and acts as a placeholder", "Skips to the next iteration", "Raises an exception"],
-        "answer": "Does nothing and acts as a placeholder"
+        "answer": "Does nothing and acts as a placeholder",
+        "explanation": "pass is a null operation used as a syntactic placeholder where a statement is required."
     },
     {
         "question": "Which keyword is used to handle exceptions in Python?",
         "options": ["catch", "except", "error", "rescue"],
-        "answer": "except"
+        "answer": "except",
+        "explanation": "Python handles errors raised inside a try block using one or more except blocks."
     },
     {
         "question": "Which block always executes whether an exception occurs or not?",
         "options": ["try", "except", "finally", "raise"],
-        "answer": "finally"
+        "answer": "finally",
+        "explanation": "The finally block always runs after try/except, making it useful for cleanup actions like closing files."
     },
     {
         "question": "Which function is used to open a file in Python?",
         "options": ["file()", "open()", "read()", "access()"],
-        "answer": "open()"
+        "answer": "open()",
+        "explanation": "The built-in open() function opens a file and returns a file object for reading or writing."
     },
     {
         "question": "Which mode opens a file for appending data?",
         "options": ["\"r\"", "\"w\"", "\"a\"", "\"x\""],
-        "answer": "\"a\""
+        "answer": "\"a\"",
+        "explanation": "Mode \"a\" opens a file for appending at the end without erasing existing contents."
     },
     {
         "question": "What is the purpose of the with statement when handling files?",
         "options": ["It speeds up file reading", "It automatically closes the file after use", "It converts the file to a string", "It deletes the file"],
-        "answer": "It automatically closes the file after use"
+        "answer": "It automatically closes the file after use",
+        "explanation": "Using 'with open(...)' ensures the file is properly closed when the block finishes, even if an error occurs."
     },
     {
         "question": "Which keyword is used to create a class in Python?",
         "options": ["class", "Class", "object", "def"],
-        "answer": "class"
+        "answer": "class",
+        "explanation": "Python classes are defined using the lowercase 'class' keyword."
     },
     {
         "question": "What is the term for a variable that belongs to an object?",
         "options": ["local variable", "instance attribute", "global variable", "static variable"],
-        "answer": "instance attribute"
+        "answer": "instance attribute",
+        "explanation": "Variables attached to a specific object (typically via self.name) are called instance attributes."
     },
     {
         "question": "How does a class inherit from another class in Python?",
         "options": ["Using the inherits keyword", "Using the extends keyword", "By placing the parent class name in parentheses after the class name", "Using the implements keyword"],
-        "answer": "By placing the parent class name in parentheses after the class name"
+        "answer": "By placing the parent class name in parentheses after the class name",
+        "explanation": "In Python, inheritance is written as class Child(Parent):."
     },
     {
         "question": "What is encapsulation in object-oriented programming?",
         "options": ["Hiding internal details of an object", "Creating multiple classes", "Deleting objects", "Converting data types"],
-        "answer": "Hiding internal details of an object"
+        "answer": "Hiding internal details of an object",
+        "explanation": "Encapsulation bundles data and methods inside a class and restricts direct access to internal implementation details."
     },
     {
         "question": "What is polymorphism in object-oriented programming?",
         "options": ["Having multiple constructors", "The ability of different objects to respond to the same method differently", "Hiding data", "Creating private variables"],
-        "answer": "The ability of different objects to respond to the same method differently"
+        "answer": "The ability of different objects to respond to the same method differently",
+        "explanation": "Polymorphism allows objects of different classes to share the same interface or method name while behaving differently."
     },
     {
         "question": "What is the name of the special method used as a constructor in Python classes?",
         "options": ["__start__", "__init__", "__new__", "__construct__"],
-        "answer": "__init__"
+        "answer": "__init__",
+        "explanation": "The __init__ method is automatically called to initialize a newly created object's attributes."
     },
     {
         "question": "What does the self parameter represent in a class method?",
         "options": ["A global variable", "The current instance of the class", "The parent class", "A static variable"],
-        "answer": "The current instance of the class"
+        "answer": "The current instance of the class",
+        "explanation": "self refers to the specific object instance on which the method was called, giving access to its attributes."
     },
     {
         "question": "What is an iterator in Python?",
         "options": ["An object that can be looped over one element at a time", "A function that returns a list", "A type of variable", "A loop statement"],
-        "answer": "An object that can be looped over one element at a time"
+        "answer": "An object that can be looped over one element at a time",
+        "explanation": "An iterator implements __iter__() and __next__() so elements can be fetched sequentially."
     },
     {
         "question": "Which keyword is used to create a generator function?",
         "options": ["return", "yield", "generate", "next"],
-        "answer": "yield"
+        "answer": "yield",
+        "explanation": "Using yield in a function turns it into a generator that produces values lazily one at a time."
     },
     {
         "question": "What type of function is defined using the lambda keyword?",
         "options": ["A named function", "An anonymous function", "A recursive function", "A static function"],
-        "answer": "An anonymous function"
+        "answer": "An anonymous function",
+        "explanation": "A lambda expression creates a small, single-expression anonymous function without using def."
     },
     {
         "question": "What does the map() function do?",
         "options": ["Filters elements from an iterable", "Applies a function to all items in an iterable", "Sorts an iterable", "Combines two iterables"],
-        "answer": "Applies a function to all items in an iterable"
+        "answer": "Applies a function to all items in an iterable",
+        "explanation": "map(func, iterable) applies func to every element of iterable and returns an iterator of results."
     },
     {
         "question": "What does the filter() function do?",
         "options": ["Applies a function to every element", "Returns elements that satisfy a condition", "Reverses a list", "Joins two lists"],
-        "answer": "Returns elements that satisfy a condition"
+        "answer": "Returns elements that satisfy a condition",
+        "explanation": "filter(func, iterable) keeps only the elements for which func returns True."
     },
     {
         "question": "What does the zip() function do?",
         "options": ["Compresses files", "Combines multiple iterables element-wise", "Removes duplicates", "Sorts elements"],
-        "answer": "Combines multiple iterables element-wise"
+        "answer": "Combines multiple iterables element-wise",
+        "explanation": "zip() pairs corresponding elements from two or more iterables into tuples."
     },
     {
         "question": "What does the enumerate() function return?",
         "options": ["A dictionary of values", "Index-value pairs from an iterable", "A sorted list", "A single value"],
-        "answer": "Index-value pairs from an iterable"
+        "answer": "Index-value pairs from an iterable",
+        "explanation": "enumerate() yields (index, item) pairs as you loop over an iterable."
     },
     {
         "question": "What does *args allow a function to accept?",
         "options": ["A fixed number of keyword arguments", "A variable number of positional arguments", "Only one argument", "No arguments"],
-        "answer": "A variable number of positional arguments"
+        "answer": "A variable number of positional arguments",
+        "explanation": "*args collects any extra positional arguments passed to a function into a tuple."
     },
     {
         "question": "What does **kwargs allow a function to accept?",
         "options": ["A variable number of keyword arguments", "A variable number of positional arguments", "Only string arguments", "No arguments"],
-        "answer": "A variable number of keyword arguments"
+        "answer": "A variable number of keyword arguments",
+        "explanation": "**kwargs collects any extra keyword arguments passed to a function into a dictionary."
     },
     {
         "question": "Which of the following is an example of list comprehension?",
         "options": ["[x for x in range(5)]", "for x in range(5): print(x)", "list(range(5)).sort()", "x = [1, 2, 3]"],
-        "answer": "[x for x in range(5)]"
+        "answer": "[x for x in range(5)]",
+        "explanation": "List comprehensions use a concise bracket syntax like [expression for item in iterable] to build a new list."
     },
     {
         "question": "What is the purpose of a virtual environment in Python?",
         "options": ["To speed up code execution", "To isolate project dependencies", "To compile Python code", "To create graphical interfaces"],
-        "answer": "To isolate project dependencies"
+        "answer": "To isolate project dependencies",
+        "explanation": "A virtual environment keeps packages for each project separate so versions do not conflict."
     },
     {
         "question": "Which command is used to install a package using pip?",
         "options": ["pip get", "pip install", "pip add", "pip new"],
-        "answer": "pip install"
+        "answer": "pip install",
+        "explanation": "'pip install <package>' downloads and installs Python libraries from PyPI."
     },
     {
         "question": "Which module is used to work with JSON data in Python?",
         "options": ["json", "jsonlib", "pyjson", "jsonify"],
-        "answer": "json"
+        "answer": "json",
+        "explanation": "Python's built-in json module provides functions to serialize and parse JSON data."
     },
     {
         "question": "Which function converts a Python object into a JSON string?",
         "options": ["json.load()", "json.dumps()", "json.read()", "json.parse()"],
-        "answer": "json.dumps()"
+        "answer": "json.dumps()",
+        "explanation": "json.dumps() ('dump string') converts a Python dictionary or list into a JSON-formatted string."
     },
     {
         "question": "What is a decorator in Python?",
         "options": ["A function that modifies another function's behavior", "A type of loop", "A built-in data type", "A comment style"],
-        "answer": "A function that modifies another function's behavior"
+        "answer": "A function that modifies another function's behavior",
+        "explanation": "A decorator wraps another function to extend or alter its behavior without changing its source code."
     },
     {
         "question": "Which symbol is used to apply a decorator to a function?",
         "options": ["#", "@", "&", "$"],
-        "answer": "@"
+        "answer": "@",
+        "explanation": "Placing @decorator_name directly above a function definition applies that decorator to the function."
     },
     {
         "question": "Which of the following is considered good practice for naming variables in Python?",
         "options": ["Using camelCase for everything", "Using descriptive lowercase names with underscores", "Using single letters always", "Using uppercase for all variables"],
-        "answer": "Using descriptive lowercase names with underscores"
+        "answer": "Using descriptive lowercase names with underscores",
+        "explanation": "PEP 8 recommends snake_case (descriptive lowercase words separated by underscores) for Python variable names."
     },
     {
         "question": "What is the scope of a variable defined inside a function called?",
         "options": ["Global scope", "Local scope", "Module scope", "Class scope"],
-        "answer": "Local scope"
+        "answer": "Local scope",
+        "explanation": "Variables created inside a function belong to its local scope and are only accessible inside that function."
     },
     {
         "question": "Which keyword allows a function to modify a global variable inside its body?",
         "options": ["global", "nonlocal", "public", "extern"],
-        "answer": "global"
+        "answer": "global",
+        "explanation": "Declaring 'global var_name' inside a function lets assignments update the module-level variable."
     },
     {
         "question": "What is the correct way to import only the sqrt function from the math module?",
         "options": ["import math.sqrt", "from math import sqrt", "include math.sqrt", "using math import sqrt"],
-        "answer": "from math import sqrt"
+        "answer": "from math import sqrt",
+        "explanation": "'from math import sqrt' imports just sqrt directly into the current namespace."
     }
 ]
 
@@ -255,42 +305,50 @@ gk_questions = [
     {
         "question": "What is the capital of France?",
         "options": ["Berlin", "Madrid", "Paris", "Rome"],
-        "answer": "Paris"
+        "answer": "Paris",
+        "explanation": "Paris is the capital and largest city of France."
     },
     {
         "question": "Which is the largest continent by area?",
         "options": ["Africa", "Asia", "Europe", "North America"],
-        "answer": "Asia"
+        "answer": "Asia",
+        "explanation": "Asia covers roughly 30% of Earth's total land area, making it the largest continent."
     },
     {
         "question": "Which river is known as the longest river in the world?",
         "options": ["Amazon River", "Nile River", "Yangtze River", "Mississippi River"],
-        "answer": "Nile River"
+        "answer": "Nile River",
+        "explanation": "The Nile River in northeastern Africa stretches about 6,650 km and is widely recognized as the longest river."
     },
     {
         "question": "What is the capital of India?",
         "options": ["Mumbai", "Kolkata", "New Delhi", "Chennai"],
-        "answer": "New Delhi"
+        "answer": "New Delhi",
+        "explanation": "New Delhi is the capital city of India and the seat of the Indian government."
     },
     {
         "question": "Which is the smallest country in the world by area?",
         "options": ["Monaco", "Vatican City", "San Marino", "Liechtenstein"],
-        "answer": "Vatican City"
+        "answer": "Vatican City",
+        "explanation": "Vatican City covers only about 0.49 square kilometers, making it the smallest independent state in the world."
     },
     {
         "question": "Which country is known as the Land of the Rising Sun?",
         "options": ["China", "Japan", "Thailand", "South Korea"],
-        "answer": "Japan"
+        "answer": "Japan",
+        "explanation": "Japan's name (Nihon/Nippon) literally translates to 'origin of the sun', hence 'Land of the Rising Sun'."
     },
     {
         "question": "Which desert is the largest hot desert in the world?",
         "options": ["Gobi Desert", "Kalahari Desert", "Sahara Desert", "Thar Desert"],
-        "answer": "Sahara Desert"
+        "answer": "Sahara Desert",
+        "explanation": "The Sahara Desert in North Africa spans over 9 million square kilometers, making it the largest hot desert."
     },
     {
         "question": "Mount Everest is located in which mountain range?",
         "options": ["Andes", "Alps", "Himalayas", "Rockies"],
-        "answer": "Himalayas"
+        "answer": "Himalayas",
+        "explanation": "Mount Everest sits on the border of Nepal and China in the Himalayan mountain range."
     },
     {
         "question": "Which is the largest ocean on Earth?",
@@ -508,42 +566,50 @@ cs_questions = [
     {
         "question": "What does CPU stand for?",
         "options": ["Central Processing Unit", "Central Program Unit", "Computer Personal Unit", "Central Processor Utility"],
-        "answer": "Central Processing Unit"
+        "answer": "Central Processing Unit",
+        "explanation": "CPU stands for Central Processing Unit, the primary component that executes instructions in a computer."
     },
     {
         "question": "What does RAM stand for?",
         "options": ["Random Access Memory", "Read Access Memory", "Random Active Memory", "Read Active Memory"],
-        "answer": "Random Access Memory"
+        "answer": "Random Access Memory",
+        "explanation": "RAM stands for Random Access Memory, which allows data to be read and written in roughly the same time regardless of location."
     },
     {
         "question": "Which type of memory is volatile?",
         "options": ["ROM", "RAM", "Hard Disk", "SSD"],
-        "answer": "RAM"
+        "answer": "RAM",
+        "explanation": "RAM is volatile memory because it loses all stored data when power is turned off, unlike ROM, HDDs, or SSDs."
     },
     {
         "question": "What does ROM stand for?",
         "options": ["Read Only Memory", "Random Only Memory", "Read Operational Memory", "Random Operational Memory"],
-        "answer": "Read Only Memory"
+        "answer": "Read Only Memory",
+        "explanation": "ROM stands for Read Only Memory, which permanently stores essential startup firmware such as BIOS/UEFI."
     },
     {
         "question": "Which storage device uses flash memory and has no moving parts?",
         "options": ["HDD", "SSD", "Floppy Disk", "CD-ROM"],
-        "answer": "SSD"
+        "answer": "SSD",
+        "explanation": "A Solid State Drive (SSD) stores data on flash memory chips with no spinning disks or mechanical heads."
     },
     {
         "question": "What does HDD stand for?",
         "options": ["Hard Disk Drive", "High Density Drive", "Hard Data Drive", "High Disk Drive"],
-        "answer": "Hard Disk Drive"
+        "answer": "Hard Disk Drive",
+        "explanation": "HDD stands for Hard Disk Drive, a traditional magnetic storage device that uses spinning platters."
     },
     {
         "question": "Which of the following is an example of an operating system?",
         "options": ["Microsoft Word", "Linux", "Photoshop", "Chrome"],
-        "answer": "Linux"
+        "answer": "Linux",
+        "explanation": "Linux is an operating system that manages hardware and software, whereas Word, Photoshop, and Chrome are applications."
     },
     {
         "question": "Which operating system is open source and free to use?",
         "options": ["Windows", "macOS", "Linux", "iOS"],
-        "answer": "Linux"
+        "answer": "Linux",
+        "explanation": "Linux is distributed under open-source licenses like the GPL, allowing anyone to inspect, modify, and use it freely."
     },
     {
         "question": "What is the core component of the Linux operating system called?",
